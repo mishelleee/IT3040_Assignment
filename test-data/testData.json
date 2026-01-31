@@ -1,0 +1,173 @@
+[
+  {
+    "id":"Pos_Fun_0001",
+    "input":"mama bath kanavaa.",
+    "expected":"මම බත් කනවා."
+  },
+  {
+    "id":"Pos_Fun_0002",
+    "input":"mama gedara yanava namuth eya enne na.",
+    "expected":"මම ගෙදර යනවා නමුත් එයා එන්නේ නෑ."
+  },
+  {
+    "id":"Pos_Fun_0003",
+    "input":"oyaa enavaanam mama balan innavaa.",
+    "expected":"ඔයා එනවානම් මම බලන් ඉන්නවා."
+  },
+  {
+    "id":"Pos_Fun_0004",
+    "input":"oyaa kohedha yannee?",
+    "expected":"ඔයා කොහෙද යන්නේ?"
+  },
+  {
+    "id":"Pos_Fun_0005",
+    "input":"methana indaganna.",
+    "expected":"මෙතන ඉඳගන්න."
+  },
+  {
+    "id":"Pos_Fun_0006",
+    "input":"api heta trip eka yanava.",
+    "expected":"අපි හෙට trip එක යනවා."
+  },
+  {
+    "id":"Pos_Fun_0007",
+    "input":"mama eeka karanne nae.",
+    "expected":"මම ඒක කරන්නේ නෑ."
+  },
+  {
+    "id":"Pos_Fun_0008",
+    "input":"subha udhaasanak.",
+    "expected":"සුභ උදෑසනක්."
+  },
+  {
+    "id":"Pos_Fun_0009",
+    "input":"karunaakarala mata pen eka dennavadha?",
+    "expected":"කරුණාකරලා මට pen එක දෙනවද?"
+  },
+  {
+    "id":"Pos_Fun_0010",
+    "input":"machan uba kohedha?",
+    "expected":"මචන් උඹ කොහෙද?"
+  },
+  {
+    "id":"Pos_Fun_0011",
+    "input":"kaama biima.",
+    "expected":"කෑම බීම."
+  },
+  {
+    "id":"Pos_Fun_0012",
+    "input":"himin himin yanna.",
+    "expected":"හෙමින් හෙමින් යන්න."
+  },
+  {
+    "id":"Pos_Fun_0013",
+    "input":"api iiye giya.",
+    "expected":"අපි ඊයේ ගියා."
+  },
+  {
+    "id":"Pos_Fun_0014",
+    "input":"mama heta ennam.",
+    "expected":"මම හෙට එන්නම්."
+  },
+  {
+    "id":"Pos_Fun_0015",
+    "input":"api okkoma yaluwo.",
+    "expected":"අපි ඔක්කොම යාලුවෝ."
+  },
+  {
+    "id":"Pos_Fun_0016",
+    "input":"mata PDF file eka email karanna.",
+    "expected":"මට PDF file එක email කරන්න."
+  },
+  {
+    "id":"Pos_Fun_0017",
+    "input":"mata rupiyal 500k one.",
+    "expected":"මට රුපියල් 500ක් ඕනේ."
+  },
+  {
+    "id":"Pos_Fun_0018",
+    "input":"api 10.30 ta hamu vemu.",
+    "expected":"අපි 10.30 ට හමු වෙමු."
+  },
+  {
+    "id":"Pos_Fun_0019",
+    "input":"oyaa, hari neda?",
+    "expected":"ඔයා, හරි නේද?"
+  },
+  {
+    "id":"Pos_Fun_0020",
+    "input":"sanniivedhanaya.",
+    "expected":"සන්නිවේදනය."
+  },
+  {
+    "id":"Pos_Fun_0021",
+    "input":"mama potha kiyawanava..",
+    "expected":"මම පොත කියවනවා."
+  },
+  {
+    "id":"Pos_Fun_0022",
+    "input":"mata badagini.",
+    "expected":"මට බඩගිනි."
+  },
+  {
+    "id":"Pos_Fun_0023",
+    "input":"api Kandy yanava.",
+    "expected":"අපි Kandy යනවා."
+  },
+  {
+    "id":"Pos_Fun_0024",
+    "input":"meka 5 kg barayi.",
+    "expected":"මේක 5 kg බරයි."
+  },
+  {
+    "id":"Neg_Fun_0001",
+    "input":"Missing spaces",
+    "expected":"මමගෙදරයනවා."
+  },
+  {
+    "id":"Neg_Fun_0002",
+    "input":"MaMa YaNaVa.",
+    "expected":"මම යනවා."
+  },
+  {
+    "id":"Neg_Fun_0003",
+    "input":"mama & oyaa @ home..",
+    "expected":"මම & ඔයා @ home.."
+  },
+  {
+    "id":"Neg_Fun_0004",
+    "input":"test@gmail.com eka.",
+    "expected":"test@gmail.com එක.."
+  },
+  {
+    "id":"Neg_Fun_0005",
+    "input":"mama gedr ynv.",
+    "expected":"මම ගෙද්ර ය්න්ව්."
+  },
+  {
+    "id":"Neg_Fun_0006",
+    "input":"ayiyo!!!!!!.",
+    "expected":"අයියෝ!!!!!!"
+  },
+  {
+    "id":"Neg_Fun_0007",
+    "input":"room 304b..",
+    "expected":"room 304b.."
+  },
+  {
+    "id":"Neg_Fun_0008",
+    "input":"www.sliit.lk web eka.",
+    "expected":"www.sliit.lk web එක."
+  },
+  {
+    "id":"Neg_Fun_0009",
+    "input":"Lankava kiyanne sundara ratak. Ehi boho sthaana balanna thiyenava. Sigiriya, Yala, saha Nuwara Eliya godak prasiddai. Api sema avuruddekama ehi yanna purudu wela innava. Oyalath ekka yanna puluwannam godak hondai.",
+    "expected":"ලන්කාව කියන්නෙ සුන්දර රටක්. එහි බොහො ස්තාන බලන්න තියෙනවා. සීගිරිය, යාල, සහ නුවර එලිය ගොඩක් ප්‍රසිද්දයි. අපි සෑම අවුරුද්දකම එහි යන්න පුරුදු වෙලා ඉන්නවා. ඔයාලත් එක්ක යන්න පුලුවන්නම් ගොඩක් හොඳයි."
+  },
+  {
+    "id":"Neg_Fun_0010",
+    "input":"mama yanava.\\noyaa enavadha?",
+    "expected":"මම යනවා.\\nඔයා එනවද?"
+  }
+
+]
